@@ -1,4 +1,6 @@
-In this article, I will show you how to create a new project template with SideWaffle. This article assumes that you have **BOTH** [Visual Studio 2017 (15.3 or later)](https://www.visualstudio.com/downloads/) installed on your machine as well as [SideWaffle Creator 2017](https://marketplace.visualstudio.com/items?itemName=Sayed-Ibrahim-Hashimi.SidewaffleCreator2017).
+In this article, I will show you how to create a new project template with SideWaffle. This article assumes that you have the following installed on your machine:
+* [Visual Studio 2017 (15.3 or later)](https://www.visualstudio.com/downloads/) with the Visual Studio Extensibility component
+* [SideWaffle Creator 2017](https://marketplace.visualstudio.com/items?itemName=Sayed-Ibrahim-Hashimi.SidewaffleCreator2017).
 
 ## Step-by-Step Video
 
