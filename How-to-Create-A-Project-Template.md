@@ -86,6 +86,7 @@ If you have any trouble following the instructions found in this article or are 
 ## Additional Resources
 * [How to Create Templates](https://aka.ms/dotnetnew-create-templates)
 * [Template Engine repository](https://github.com/dotnet/templating/)
+* [Template Engine samples repository](https://github.com/dotnet/dotnet-template-samples/)
 * [Template Engine Wiki](https://github.com/dotnet/templating/wiki)
 * [SideWaffle Creator 2017 code](https://github.com/ligershark/sidewafflev2)
   * Note: This may move into the main [SideWaffle repository](https://github.com/ligershark/side-waffle)
