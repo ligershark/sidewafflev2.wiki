@@ -6,7 +6,7 @@ In this article, I will show you how to create a new multi-project template with
 
 Below is a ten minute video that showing the steps we will be covering in this article. If you missed anything in the video you can find step-by-step instructions below.
 
-[![How to Create Project Templates for Visual Studio 2017 using SideWaffle Creator 2017 - https://youtu.be/g6az_N95dVM?[t=5m19s](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](hhttps://youtu.be/g6az_N95dVM?t=5m19s)
+[![How to Create Project Templates for Visual Studio 2017 using SideWaffle Creator 2017 - https://youtu.be/g6az_N95dVM?t=5m19s](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](https://youtu.be/g6az_N95dVM?t=5m19s)
 
 ## Step-by-Step Instructions
 ### 1. Create a template pack with your first project
